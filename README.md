@@ -33,7 +33,7 @@ The visual identity is managed through a single external stylesheet (`css/style.
 ## 📂 Project Structure
 
 ```text
-ICT Project/
+timecraft-watches/
 ├── index.html
 ├── products.html
 ├── contact.html
@@ -53,8 +53,10 @@ ICT Project/
 ---
 
 ## 🚀 How to Run Locally
-1. **Clone or Download** this repository to your computer.
-2. Open the **`ICT Project`** folder.
+1. Clone this repository or click **Code** → **Download ZIP** and extract it:
+   ```bash
+   git clone [https://github.com/mianhussain005-cyber/timecraft-watches.git](https://github.com/mianhussain005-cyber/timecraft-watches.git)
+2. Open the **`timecraft-watches`** folder.
 3. Double-click on **`index.html`** to launch the website in any modern web browser (Chrome, Edge, or Firefox).
 
 ---
